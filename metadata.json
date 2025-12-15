@@ -1,0 +1,8 @@
+{
+  "name": "ERS - Emergency Response System",
+  "description": "A comprehensive Emergency Response System with Role-based access, Realtime Firebase alerts, and Gemini AI reporting.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
